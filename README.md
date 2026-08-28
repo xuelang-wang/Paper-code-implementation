@@ -1,10 +1,12 @@
+
+
 # Paper-code-implementation
 
 提供一些论文的代码，期望能够让某些小伙伴少走一些弯路。有兴趣的欢迎加入！！！！
 
 **有错欢迎指出，能够提供正确或校正版本更好**
 
-**Notice:** `toolbox_users`包含必备的工具箱
+**Notice:** `toolbox_users`包含必备的工具箱，运行`Mode Predictive Control(MPC)`目录下的`*.m`文件需要mpt3
 
 **另附外国论文下载神器:**`sci-hub` 最新地址请转[http://tool.yovisun.com/scihub](http://tool.yovisun.com/scihub)
 
